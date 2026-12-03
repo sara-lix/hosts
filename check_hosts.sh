@@ -13,3 +13,4 @@
      [[ -z "$ip" || "$ip" == \#* ]] && continue
      check_ip "$name" "$ip" "$DNS"
    done < /etc/hosts
+echo "student A: Anamaria Vintila"
